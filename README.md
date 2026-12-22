@@ -29,8 +29,6 @@
 
 - Hail - [Github](https://github.com/aistra0528/Hail) 雹，可冻结/停用/隐藏应用的启动器，支持分标签管理应用。需shizuku/dhizuku/adb/root
 
-- 爱玩机工具箱 - [版本1](https://aiwanjitool.cn/) - [版本2](https://doc.byyoung.top/)
-
 - [MT管理器](https://mt2.cn/) - 开发者的文件管理器，支持apk文件编辑/签名等众多专业功能(收费)
 
 - [Canta](https://samolego.github.io/Canta/) - [Github](https://github.com/samolego/Canta) - 卸载当前用户系统应用，可还原，需shizuku。
