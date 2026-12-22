@@ -33,8 +33,6 @@
 
 - [MT管理器](https://mt2.cn/) - 开发者的文件管理器，支持apk文件编辑/签名等众多专业功能(收费)
 
-- 质感文件 - [Github](https://github.com/zhanghai/MaterialFiles) - 免费实用的文件管理器，支持FTP，可选shizuku/root管理系统内部文件
-
 - [Canta](https://samolego.github.io/Canta/) - [Github](https://github.com/samolego/Canta) - 卸载当前用户系统应用，可还原，需shizuku。
     - 卸载小米[智能服务]会延长系统应用启动时间，直接删除这个目录内所有文件`/storage/emulated/0/Android/data/com.miui.systemAdSolution/files` ，然后新建空白文件 `miad` 就可以无广告了
 - Debloat-HyperOS-App - [Github](https://github.com/AnasAbdullh/Debloat-HyperOS-App) 小米澎湃专用，安全卸载应用(内置可安全卸载列表)，可还原，需要Shizuku
@@ -58,14 +56,6 @@
 
 - GiteePro - [Github](https://github.com/qfmod/GiteePro) 小巧的第三方Gitee仓库文件简易管理器，使用token登陆，支持单仓库文件的下载/编辑/删除 操作
 
-- [畅听FM](https://docs.qq.com/doc/DUnFlRWlhYVNreVhN) Android端在线听广播节目的音频播放器
-
-- [我的听书](https://gitee.com/lyndonlv/tingshu) Android端在线听小说，已停更
-
-- 影视星球 -[Github](https://github.com/303562915/tv) 精简适用的tvbox源播放器，内置多源
-
-- MBox - [Github](https://github.com/XiaoRanLiu3119/TVBoxOS-Mobile) 面向手机的TVbox修改版，自定义源的 视频/电视/直播 在线播放器
-
 - TVbox - [Github](https://github.com/ZxxXinI/tvbox) 小而美的在线视频播放器，横屏，内置源。支持电视端/手机端
 
 - Legado/阅读 - [Github](https://github.com/LegadoTeam/legado) 是一款免费的 Android 平台开源小说阅读器。支持自定义/订阅书源(含音/视频/漫画)，界面自定义程度高，是看网络小说的神器，还额外支持音频、视频和漫画
@@ -74,10 +64,7 @@
 
 ---
 
-- github 加速
-    - [speed](https://github.com/zejiahuang/speed) 手动加载 [watt.txt](./github-vpn/watt.txt)规则文件，或配合 [代理pac文件](./github-vpn/README.md)
-
-- [其它小工具](https://lhj3432.github.io/html)
+- [其它小工具](https://lhj3432.github.io/)
 
 - 开源apk签名工具
     - [篱签](https://github.com/jasper2580/liqian)
